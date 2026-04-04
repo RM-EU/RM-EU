@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-https://badge.mediaplus.ma/kettlebells/mracz?1337Badge=off&UM6P=off
+<a href="https://github.com/oakoudad/badge42"><img src="https://badge.mediaplus.ma/kettlebells/mracz?1337Badge=off&UM6P=off" alt="mracz's 42 stats" /></a>
 
 <!--
 **RM-EU/RM-EU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
